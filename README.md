@@ -1,4 +1,4 @@
-## fot run this project you need to intall 
+## for run this project you need to intall 
 
 ## libraries               ## How to install them 
 express                    npm install express

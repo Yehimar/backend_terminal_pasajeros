@@ -1,4 +1,5 @@
 const { jsonResponse } = require("../lib/jsonResponse");
+require("dotenv").config();
 const { registrarUsuario } = require("../schema/usuario");
 const bcrypt = require("bcrypt");
 
