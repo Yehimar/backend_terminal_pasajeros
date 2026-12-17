@@ -7,7 +7,6 @@ const bcrypt = require("bcrypt");
 const router = require("express").Router();
 
 router.post("/", async (req, res) =>{
-    console.log("Datos recibidos:", req.body)
     const { nombre, email, telefono, username, contraseña } = req.body;
 
     if(!!!nombre || !!!email || !!!telefono || !!!username || !!!contraseña) {
